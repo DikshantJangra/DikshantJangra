@@ -1,61 +1,24 @@
-<div align="center">
-Engineer • Builder • Problem Solver
-</div>
+## I build software end to end: AI agents, the backends behind them, and the apps people actually use.
+
+**[Portfolio](https://dikshantjangra.me)** · **[Resume](https://dikshantjangra.me/resume)** · **[LinkedIn](https://www.linkedin.com/in/dikshantjangra/)**
+
+### Recently shipped
+<!-- shipped:start -->
+- 📦 [newtonclaw@1.0.10](https://www.npmjs.com/package/newtonclaw)
+- 📦 [blazeresolver@0.8.1](https://www.npmjs.com/package/blazeresolver)
+- 🔀 [Build the signed-in app in the new design](https://github.com/PunitYadavRao/bbHub/pull/3) in PunitYadavRao/bbHub
+- 🔀 [docs(microsite): open Ask AI widget as a sidebar](https://github.com/backstage/backstage/pull/37123) in backstage/backstage
+- 🔀 [Add VOID Theme to the README](https://github.com/Nriver/awesome-trilium/pull/73) in Nriver/awesome-trilium
+<!-- shipped:end -->
+
+### Start here
+- 🛵 **[BlazeEats](https://blazeeats.in)** store, kitchen, rider and HQ apps, taking hundreds of orders a day
+- 🧞 **[Jinn](https://github.com/DikshantJangra/Jinn)** offline Gemma assistant
+- 🎓 **[NewtonClaw](https://github.com/DikshantJangra/NewtonClaw)** study agent for your terminal and Telegram
+- 🔧 **[BlazeResolver](https://github.com/DikshantJangra/BlazeResolver)** bug reports in, reviewed pull requests out
+- 🚩 **[flagsmith-flag-retire](https://github.com/DikshantJangra/flagsmith-flag-retire)** agent skill that retires stale feature flags
+- 🔑 **[Keystead](https://github.com/DikshantJangra/KeyStead)** an agency's agent does the work, the client keeps the keys
 
 ---
 
-## Introduction
-
-My projects describe who I am as an engineer.  
-I work on ideas that combine clarity, structure, and innovation — whether technical platforms, learning workflows, or explorations of culture and creativity.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,figma,supabase,python,js,ts,arduino,git,github,vscode,vercel" />
-
-</div>
-
----
-
-## Selected Projects
-
-→ [NAMASTE-ICD](https://github.com/DikshantJangra/NAMASTE-ICD)  
-ICD management platform integrating workflows for structured health data.  
-
-→ [SIH Project FROSS](https://github.com/DikshantJangra/SIH-Project-FROSS)  
-A Smart India Hackathon project integrating systems and solving for scale.  
-
-→ [Daywise](https://github.com/DikshantJangra/Daywise)  
-Structure daily notes with clean timelines, summaries, and sections — powered by local logic or Gemini AI.  
-
-→ [BharatViraasat](https://github.com/DikshantJangra/BharatViraasat)  
-Exploring Bharat — the timeless land of ancient wisdom.  
-
-→ [AttackOnTitans](https://github.com/DikshantJangra/AttackOnTitans)  
-A fan project dedicated to Attack on Titans.  
-
----
-
-## Metrics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DikshantJangra&show_icons=true&theme=radical&hide_border=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DikshantJangra&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
-
-## Links
-
-<div align="center">
-
-<a href="https://linkedin.com/in/dikshantjangra" target="_blank">LinkedIn</a>  
-<a href="https://github.com/DikshantJangra" target="_blank">GitHub</a>  
-
-</div>
+Open to SDE and AI engineering internships from January 2027. Mail me: **[contact@dikshantjangra.me](mailto:contact@dikshantjangra.me)**
