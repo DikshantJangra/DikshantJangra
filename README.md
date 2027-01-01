@@ -6,9 +6,9 @@
 <!-- shipped:start -->
 - 📦 [newtonclaw@1.0.10](https://www.npmjs.com/package/newtonclaw)
 - 📦 [blazeresolver@0.8.1](https://www.npmjs.com/package/blazeresolver)
-- 🔀 [Build the signed-in app in the new design](https://github.com/PunitYadavRao/bbHub/pull/3) in PunitYadavRao/bbHub
-- 🔀 [docs(microsite): open Ask AI widget as a sidebar](https://github.com/backstage/backstage/pull/37123) in backstage/backstage
-- 🔀 [Add VOID Theme to the README](https://github.com/Nriver/awesome-trilium/pull/73) in Nriver/awesome-trilium
+- 🔀 [fix(db): warn when SQLite silently falls back from WAL at startup](https://github.com/voidmind-io/voidllm/pull/552) in voidmind-io/voidllm
+- 🔀 [fix(aws/globalaccelerator): only return DualStackDnsName for dual-stack accelerators](https://github.com/stackshy/cloudemu/pull/2447) in stackshy/cloudemu
+- 🔀 [fix: point coop status to the right client ID and log in worktrees and submodules](https://github.com/LeoBernazzoli/co-op/pull/781) in LeoBernazzoli/co-op
 <!-- shipped:end -->
 
 ### Start here
