@@ -6,9 +6,9 @@
 <!-- shipped:start -->
 - 📦 [newtonclaw@1.0.10](https://www.npmjs.com/package/newtonclaw)
 - 📦 [blazeresolver@0.8.1](https://www.npmjs.com/package/blazeresolver)
-- 🔀 [fix(db): warn when SQLite silently falls back from WAL at startup](https://github.com/voidmind-io/voidllm/pull/552) in voidmind-io/voidllm
-- 🔀 [fix(aws/globalaccelerator): only return DualStackDnsName for dual-stack accelerators](https://github.com/stackshy/cloudemu/pull/2447) in stackshy/cloudemu
-- 🔀 [fix: point coop status to the right client ID and log in worktrees and submodules](https://github.com/LeoBernazzoli/co-op/pull/781) in LeoBernazzoli/co-op
+- 🔀 [fix(host-ts): count randomFill offset and size in elements, and take an ArrayBuffer](https://github.com/anomalyco/tear/pull/632) in anomalyco/tear
+- 🔀 [docs(manifest): include sha256: in the index update OCI layout example](https://github.com/oras-project/oras/pull/2869) in oras-project/oras
+- 🔀 [fix(file): name the file when a write is refused](https://github.com/oras-project/oras-go/pull/2070) in oras-project/oras-go
 <!-- shipped:end -->
 
 ### Start here
